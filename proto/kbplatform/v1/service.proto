@@ -5,7 +5,7 @@ package kbplatform.v1;
 import "google/protobuf/timestamp.proto";
 import "google/protobuf/empty.proto";
 
-option go_package = "github.com/your-org/kb-platform-proto/gen/go/kbplatform/v1";
+option go_package = "github.com/disillusioners/kb-platform-proto/gen/go/kbplatform/v1";
 
 service KBPlatformService {
   // Query / RAG
